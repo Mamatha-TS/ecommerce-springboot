@@ -1,0 +1,663 @@
+{
+	"info": {
+		"_postman_id": "eb5bb855-d95c-4c65-86a8-9d9cb0bd9ffb",
+		"name": "Ecommerce_DB",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38846273"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"email\": \"mamathats@gmail.com\",\r\n    \"password\": \"mamatha123\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/auth/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"auth",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Mamatha T S\",\r\n    \"email\": \"mamatha@gmail.com\",\r\n    \"password\": \"Password123\",\r\n    \"role\": \"CUSTOMER\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/auth/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"auth",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJzYW50aG9zaEBnbWFpbC5jb20iLCJpYXQiOjE3NjI3Njk3NjUsImV4cCI6MTc2Mjg1NjE2NX0.7XlZ3Z7X6NIQlCnOBJ60EzJOd1cBtzOrhPTnOglPI1k",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"Santhosh\",\r\n    \"email\": \"santhosh@gmail.com\",\r\n    \"password\": \"santhosh123\",\r\n    \"role\": \"CUSTOMER\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/users/14",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"users",
+						"14"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get_userById",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/users/10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"users",
+						"10"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_user",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/users/10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"users",
+						"10"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create_product",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Wireless Mouse\",\r\n  \"description\": \"Ergonomic Bluetooth wireless mouse\",\r\n  \"price\": 599.99,\r\n  \"stock\": 100,\r\n  \"category\": \"Electronics\",\r\n  \"imageUrl\": \"https://example.com/mouse.jpg\",\r\n  \"rating\": 4.5\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_product",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Wireless Mouse Pro\",\r\n  \"description\": \"Ergonomic mouse with silent clicks\",\r\n  \"price\": 749.00,\r\n  \"stock\": 80,\r\n  \"category\": \"Electronics\",\r\n  \"imageUrl\": \"https://example.com/mouse-pro.jpg\",\r\n  \"rating\": 4.8\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/products/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"products",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_All_Products",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_productById",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Wireless Mouse Pro\",\r\n  \"description\": \"Ergonomic mouse with silent clicks\",\r\n  \"price\": 749.00,\r\n  \"stock\": 80,\r\n  \"category\": \"Electronics\",\r\n  \"imageUrl\": \"https://example.com/mouse-pro.jpg\",\r\n  \"rating\": 4.8\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/products/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"products",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Delete_ProductById",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Wireless Mouse Pro\",\r\n  \"description\": \"Ergonomic mouse with silent clicks\",\r\n  \"price\": 749.00,\r\n  \"stock\": 80,\r\n  \"category\": \"Electronics\",\r\n  \"imageUrl\": \"https://example.com/mouse-pro.jpg\",\r\n  \"rating\": 4.8\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/products/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"products",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_cartItem",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"cartItemId\": 1,\r\n  \"quantity\": 3\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/cart/update",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"cart",
+						"update"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add_product_to_cart",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"productId\": 1,\r\n  \"quantity\": 2\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/cart/add/3?quantity=4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"cart",
+						"add",
+						"3"
+					],
+					"query": [
+						{
+							"key": "quantity",
+							"value": "4"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete_cartItem",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzcxMDk2LCJleHAiOjE3NjI4NTc0OTZ9.lGd0GnlY3KQ3ClIJtwisp07kOIIA7e7nVSk9aHLRaN4",
+							"type": "string"
+						}
+					]
+				},
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"productId\": 1,\r\n  \"quantity\": 2\r\n}\r\n"
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/cart/remove/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"cart",
+						"remove",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_carts",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzg1Mjk1LCJleHAiOjE3NjI4NzE2OTV9.UDXCB2ppErsaJcPJQ-ifEoh7hdqotm1R6FJxh6k3v48",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/api/cart",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"cart"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "order_checkout",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzg1Mjk1LCJleHAiOjE3NjI4NzE2OTV9.UDXCB2ppErsaJcPJQ-ifEoh7hdqotm1R6FJxh6k3v48",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"paymentMethod\": \"CARD\",\r\n  \"address\": \"Bangalore, Karnataka\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/orders/checkout",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"checkout"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_orders",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzg1Mjk1LCJleHAiOjE3NjI4NzE2OTV9.UDXCB2ppErsaJcPJQ-ifEoh7hdqotm1R6FJxh6k3v48",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/orders",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get_OrderById",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzg1Mjk1LCJleHAiOjE3NjI4NzE2OTV9.UDXCB2ppErsaJcPJQ-ifEoh7hdqotm1R6FJxh6k3v48",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": ""
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/orders/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJtYW1hdGhhdHNAZ21haWwuY29tIiwiaWF0IjoxNzYyNzg1Mjk1LCJleHAiOjE3NjI4NzE2OTV9.UDXCB2ppErsaJcPJQ-ifEoh7hdqotm1R6FJxh6k3v48",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"status\": \"SHIPPED\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/api/orders/1/status",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"api",
+						"orders",
+						"1",
+						"status"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
